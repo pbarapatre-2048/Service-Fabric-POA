@@ -121,7 +121,7 @@ By default the script will create a `release` package of the application in `out
 
 ### Deploy Application
 
-Choose one of the following methods for deployment. Service Fabric best practice is to use arm templates for application deployments. Example template and argument files are located in [/arm](/arm) directory.  
+Choose one of the following methods for deployment. Service Fabric best practice is to use an arm templates for application deployments. Example template and argument files are located in [/arm](/arm) directory.  
 
 #### Click button below to deploy using azure arm app template
 
